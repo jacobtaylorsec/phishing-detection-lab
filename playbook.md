@@ -107,15 +107,7 @@ flowchart TD
 
 ---
 
-## 8. Mail Server Evidence (Ground Truth) 
-
-**Message Delivery Proof**  
-![Mail Log Delivery](screenshots/mail-server/04_postfix_mail_log_delivery.png)  
-![Maildir New Message](screenshots/mail-server/05_maildir_new_message.png)  
-
----
-
-## 9. User Communication (Template)
+## 8. User Communication (Template)
 
 **Subject:** Security Notice – Phishing Email Identified  
 
@@ -135,7 +127,7 @@ Thank you for your vigilance,
 
 ---
 
-## 10. Metrics
+## 9. Metrics
 - **MTTD (Mean Time to Detect):** ~10 minutes (delivery → Splunk alert)  
 - **MTTR (Mean Time to Respond):** ~40 minutes (delivery → recovery complete)  
 - **Emails sent/delivered:** 20  
@@ -147,7 +139,7 @@ Thank you for your vigilance,
 
 ---
 
-## 11. Lessons Learned
+## 10. Lessons Learned
 
 **Technical**  
 - Domain spoofing bypassed basic controls and reached multiple users  
@@ -162,7 +154,7 @@ Thank you for your vigilance,
 - Automation of quarantine workflows should be prioritized to reduce exposure window and MTTR  
 - MFA and credential resets prevented escalation from the single credential submission   
 
-## 12. SOC Ticket
+## 11. SOC Ticket
 
 A detailed incident ticket has been documented separately:  
 ➡️ See [incident_ticket.md](incident_ticket.md) for the full record.  
@@ -183,7 +175,7 @@ A detailed incident ticket has been documented separately:
 ---
 
 
-## 13. Executive Summary
+## 12. Executive Summary
 
 On **September 9, 2025**, the SOC investigated a phishing campaign impersonating Microsoft with the subject line *“Action Required: Verify Your Account Immediately.”* The attack targeted 20 users using the spoofed domain `micros0ft.com`.  
 
@@ -193,4 +185,8 @@ The incident was contained with no evidence of lateral movement or unauthorized 
 
 ---
 
+## 13. References
+- [NIST 800-61: Computer Security Incident Handling Guide](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf)  
+- [CISA – Avoiding Social Engineering and Phishing Attacks](https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks)  
+- [Microsoft – Anti-Phishing Protection](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/anti-phishing-protection)  
 
