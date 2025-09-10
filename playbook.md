@@ -28,9 +28,8 @@ Audience: Tier 1–2 SOC analysts, with escalation to Tier 3 if required.
   ![SWAKS Result](screenshots/attacks/02_kali_swaks_result.png)
 
 - **Phishing email delivered to Thunderbird:**  
-  ![Inbox Phish Email](screenshots/attacks/03_thunderbird_inbox_phish_email.png)  
-  ![Phish Email Body](screenshots/attacks/04_thunderbird_phish_email.png)  
-  ![Email Headers](screenshots/attacks/05_thunderbird_email_headers.png)
+  ![Phish Email Body](screenshots/attacks/03_thunderbird_phish_email.png)  
+  ![Email Headers](screenshots/attacks/04_thunderbird_email_headers.png)
 
 - **Raw logs in Splunk:**  
   ![Raw Phishing Logs](screenshots/logs/01_splunk_raw_phishing_logs.png)
